@@ -19,12 +19,12 @@
 
 // ROZDZIAŁY
 #include "chapters/01-wstep.typ"
-// #include "chapters/02-analiza.typ"
-// #include "chapters/03-architektura.typ"
-// #include "chapters/04-projekt.typ"
-// #include "chapters/05-implementacja.typ"
-// #include "chapters/06-testowanie.typ"
-// #include "chapters/07-podsumowanie.typ"
+#include "chapters/02-analiza.typ"
+#include "chapters/03-architektura.typ"
+#include "chapters/04-projekt.typ"
+#include "chapters/05-implementacja.typ"
+#include "chapters/06-testowanie.typ"
+#include "chapters/07-podsumowanie.typ"
 
 // BIBLIOGRAFIA I SPISY
 #bibliography("refs.bib", style: "ieee")

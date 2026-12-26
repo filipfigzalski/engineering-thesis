@@ -353,10 +353,10 @@
     set align(center)
 
     v(60pt)
-    text(size: 17.28pt, weight: "bold", title)
+    text(size: 24pt, weight: "bold", title)
 
     v(2.6em)
-    text(size: 12pt, {
+    text(size: 20pt, {
       if authors.len() == 1 {
         authors.first()
       } else {
